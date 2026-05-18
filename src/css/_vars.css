@@ -1,0 +1,16 @@
+:root {
+	/* COLORS */
+	--color-white: #ffffff;
+	--color-black: #000000;
+
+	--color-accent: #284b9c;
+
+	--button-hover: #3e5da6;
+
+	/* GRID */
+	--gap: 20px;
+	--container-width: 1320px;
+	--container-offset: 15px; /* FONT */
+	--font-family: 'Inter', sans-serif;
+	--second-family: 'Unageo', sans-serif;
+}
